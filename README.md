@@ -1,0 +1,1 @@
+This project is a Java-based Student Grade Calculator that calculates student percentages and assigns grades based on marks entered by the user. The application uses core Java concepts such as variables, conditional statements, loops, methods, and user input handling.
